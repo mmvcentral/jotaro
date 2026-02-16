@@ -1,9 +1,9 @@
 [Info]
-name = "Jotaro Kujo"		;空条承太郎
-displayname = "Jotaro"	;空条承太郎
+name = "Jotaro Kujo"		;Character name
+displayname = "Jotaro"	;Display name
 versiondate=01,26,2011	;Version date of character
 mugenversion=06,14,2003	;Version of M.U.G.E.N character works on
-author="Warusaki3"		;悪咲3号
+author="Warusaki3"		;Original author
 pal.Defaults=4,5
 
 [Files]
@@ -17,18 +17,18 @@ stcommon=common1.cns
 sprite=jotaro.sff
 anim=jotaro.air
 sound=jotaro.snd
-pal1=act004.act;スタンドボタンカラー
-pal2=act005.act;スタートボタンカラー
-pal3=act006.act;メディコス版アクションフィギュアカラー
-pal4=act001.act;弱攻撃カラー
-pal5=act002.act;中攻撃カラー
-pal6=act003.act;強攻撃カラー
-pal7=act010.act;18巻表紙カラー
-pal8=act011.act;オリジナルカラー1
-pal9=act012.act;オリジナルカラー2
-pal10=act007.act;47巻表紙カラー
-pal11=act008.act;33巻表紙カラー（コートは緑にアレンジ）
-pal12=act009.act;16巻表紙カラー
+pal1=act004.act;Standard JoJo
+pal2=act005.act;Standard JoJo
+pal3=act006.act;Anime version JoJo
+pal4=act001.act;High kick JoJo
+pal5=act002.act;Mid kick JoJo
+pal6=act003.act;Low kick JoJo
+pal7=act010.act;18-year-old version JoJo
+pal8=act011.act;Easy JoJo 1
+pal9=act012.act;Easy JoJo 2
+pal10=act007.act;47-year-old version JoJo
+pal11=act008.act;33-year-old version JoJo (leg reverted)
+pal12=act009.act;16-year-old version JoJo
 
 ;[Arcade]
 ;intro.storyboard = opening.def

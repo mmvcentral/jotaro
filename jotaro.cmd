@@ -1,4 +1,4 @@
-;-| AI |------------------------------------------------------
+;-| AI Commands |------------------------------------------------------
 [Command]
 name = "CPU1"
 command = U, D, F
@@ -149,399 +149,399 @@ name = "CPU30"
 command = D, D, F, F
 time = 1
 
-;-| ’´•KE‹Z |--------------------------------------------------------
+;-| Special Move Commands |--------------------------------------------------------
 [Command]
-name = "ƒvƒbƒcƒ“ƒIƒ‰"
+name = "?v?b?c???I??"
 command = ~D, DF, F, x+y
 time = 18
 
 [Command]
-name = "ƒvƒbƒcƒ“ƒIƒ‰"
+name = "?v?b?c???I??"
 command = ~D, DF, F, y+z
 time = 18
 
 [Command]
-name = "ƒvƒbƒcƒ“ƒIƒ‰"
+name = "?v?b?c???I??"
 command = ~D, DF, F, z+x
 time = 18
 
 [Command]
-name = "ƒvƒbƒcƒ“ƒIƒ‰"
+name = "?v?b?c???I??"
 command = ~D, DF, F, b
 time = 18
 
 [Command]
-name = "ƒvƒbƒcƒ“ƒIƒ‰"
+name = "?v?b?c???I??"
 command = ~D, DF, F, ~b
 time = 18
 
 [Command]
-name = "ƒXƒ^[ƒuƒŒƒCƒJ[1"
+name = "?X?^?[?u???C?J?[1"
 command = ~D, DB, B, x+y
 time = 18
 
 [Command]
-name = "ƒXƒ^[ƒuƒŒƒCƒJ[2"
+name = "?X?^?[?u???C?J?[2"
 command = ~D, DB, B, y+z
 time = 18
 
 [Command]
-name = "ƒXƒ^[ƒuƒŒƒCƒJ[3"
+name = "?X?^?[?u???C?J?[3"
 command = ~D, DB, B, z+x
 time = 18
 
 [Command]
-name = "ƒXƒ^[ƒuƒŒƒCƒJ[3"
+name = "?X?^?[?u???C?J?[3"
 command = ~D, DB, B, b
 time = 18
 
 [Command]
-name = "ƒXƒ^[ƒuƒŒƒCƒJ[3"
+name = "?X?^?[?u???C?J?[3"
 command = ~D, DB, B, ~b
 time = 18
 
 [Command]
-name = "ƒXƒ^[ƒvƒ‰ƒ`ƒiEƒUEƒ[ƒ‹ƒh"
+name = "?X?^?[?v???`?i?E?U?E???[???h"
 command = ~F, y, x, F, a
 time = 30
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, D, B, U, F, D, B, U, x+y
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, B, U, F, D, B, U, F, x+y
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, U, F, D, B, U, F, D, x+y
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, F, D, B, U, F, D, B, x+y
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, U, B, D, F, U, B, D, x+y
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, F, U, B, D, F, U, B, x+y
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, D, F, U, B, D, F, U, x+y
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, B, D, F, U, B, D, F, x+y
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, D, B, U, F, D, B, U, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, B, U, F, D, B, U, F, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, U, F, D, B, U, F, D, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, F, D, B, U, F, D, B, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, U, B, D, F, U, B, D, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, F, U, B, D, F, U, B, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, D, F, U, B, D, F, U, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, B, D, F, U, B, D, F, y+z
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, D, B, U, F, D, B, U, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, B, U, F, D, B, U, F, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, U, F, D, B, U, F, D, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, F, D, B, U, F, D, B, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, U, B, D, F, U, B, D, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, F, U, B, D, F, U, B, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, D, F, U, B, D, F, U, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, B, D, F, U, B, D, F, z+x
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, D, B, U, F, D, B, U, b
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, B, U, F, D, B, U, F, b
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, U, F, D, B, U, F, D, b
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, F, D, B, U, F, D, B, b
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~F, U, B, D, F, U, B, D, b
 time = 40
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~D, F, U, B, D, F, U, B, b
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~B, D, F, U, B, D, F, U, b
 time = 60
 
 [Command]
-name = "ƒ‰ƒbƒVƒ…ƒIƒ‰"
+name = "???b?V???I??"
 command = ~U, B, D, F, U, B, D, F, b
 time = 60
 
-;-| •KE‹Z |------------------------------------------------------
+;-| ?K?E?Z |------------------------------------------------------
 [Command]
-name = "ƒIƒ‰ƒIƒ‰1"
+name = "?I???I??1"
 command = ~D, DF, F, x
 time = 12
 
 [Command]
-name = "ƒIƒ‰ƒIƒ‰1"
+name = "?I???I??1"
 command = ~D, DF, F, ~x
 time = 12
 
 [Command]
-name = "ƒIƒ‰ƒIƒ‰1"
+name = "?I???I??1"
 command = ~D, DF, F, b
 time = 12
 
 [Command]
-name = "ƒIƒ‰ƒIƒ‰1"
+name = "?I???I??1"
 command = ~D, DF, F, ~b
 time = 12
 
 [Command]
-name = "ƒIƒ‰ƒIƒ‰2"
+name = "?I???I??2"
 command = ~D, DF, F, y
 time = 12
 
 [Command]
-name = "ƒIƒ‰ƒIƒ‰2"
+name = "?I???I??2"
 command = ~D, DF, F, ~y
 time = 12
 
 [Command]
-name = "ƒIƒ‰ƒIƒ‰3"
+name = "?I???I??3"
 command = ~D, DF, F, z
 time = 12
 
 [Command]
-name = "ƒIƒ‰ƒIƒ‰3"
+name = "?I???I??3"
 command = ~D, DF, F, ~z
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, x
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, ~x
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, b
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, ~b
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, y
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, ~y
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, z
 time = 12
 
 [Command]
-name = "ƒXƒ^[ƒtƒBƒ“ƒK["
+name = "?X?^?[?t?B???K?["
 command = ~F, D, DF, ~z
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, x
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, ~x
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, b
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, ~b
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, y
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, ~y
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, z
 time = 12
 
 [Command]
-name = "ƒ]ƒb‚Æ‚·‚é‚º"
+name = "?]?b?????"
 command = ~B, D, DB, ~z
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰1"
+name = "?}?b?n?I??1"
 command = ~D, DB, B, x
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰1"
+name = "?}?b?n?I??1"
 command = ~D, DB, B, ~x
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰1"
+name = "?}?b?n?I??1"
 command = ~D, DB, B, b
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰1"
+name = "?}?b?n?I??1"
 command = ~D, DB, B, ~b
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰2"
+name = "?}?b?n?I??2"
 command = ~D, DB, B, y
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰2"
+name = "?}?b?n?I??2"
 command = ~D, DB, B, ~y
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰3"
+name = "?}?b?n?I??3"
 command = ~D, DB, B, z
 time = 12
 
 [Command]
-name = "ƒ}ƒbƒnƒIƒ‰3"
+name = "?}?b?n?I??3"
 command = ~D, DB, B, ~z
 time = 12
 
 [Command]
-name = "ƒXƒ^ƒ“ƒhoŒ»UŒ‚"
+name = "?X?^???h?o???U??"
 command = ~D, DF, F, a
 time = 12
 
 [Command]
-name = "ƒXƒ^ƒ“ƒhoŒ»UŒ‚"
+name = "?X?^???h?o???U??"
 command = ~D, DF, F, ~a
 time = 12
 
 [Command]
-name = "ƒ^ƒ“ƒfƒ€"
+name = "?^???f??"
 command = ~D, DB, B, a
 time = 12
 
-;-| ‚Q‰ñ‰Ÿ‚µ‹Z |-----------------------------------------------------------
+;-| ?Q?????Z |-----------------------------------------------------------
 [Command]
 name = "longjump"
 command = D, $U
@@ -557,7 +557,7 @@ name = "BB"
 command = B, B
 time = 10
 
-;-| ‚QE‚RŒÂ‚Ì“¯‰Ÿ‚µ‹Z |-----------------------------------------------
+;-| ?Q?E?R?‚?????????Z |-----------------------------------------------
 [Command]
 name = "recovery"
 command = x+y
@@ -578,7 +578,7 @@ name = "recovery"
 command = x+y+z
 time = 5
 
-;-| •ûŒü‚Æƒ{ƒ^ƒ“‚Åo‚·‹Z |---------------------------------------------------------
+;-| ??????{?^????o???Z |---------------------------------------------------------
 [Command]
 name = "down_a"
 command = /$D,a
@@ -589,7 +589,7 @@ name = "down_b"
 command = /$D,b
 time = 1
 
-;-| ƒ{ƒ^ƒ“İ’èi‚¢‚¶‚ç‚È‚¢j|---------------------------------------------------------
+;-| ?{?^?????i?????????j|---------------------------------------------------------
 [Command]
 name = "a"
 command = a
@@ -625,7 +625,7 @@ name = "start"
 command = s
 time = 1
 
-;-| ‰Ÿ‚µ‚Á‚Ï‚È‚µİ’èi‚¢‚¶‚ç‚È‚¢j-------------------------------------------------------
+;-| ?????????????i?????????j-------------------------------------------------------
 [Command]
 name = "holdfwd"
 command = /$F
@@ -691,11 +691,11 @@ name = "down"
 command = $D
 time = 1
 
-; ‰º‚Ì‹Lq«‚Íâ‘Î‚ÉÁ‚³‚È‚¢‚Å‚­‚¾‚³‚¢B
+; ????L?q???????????????????????B
 [Statedef -1]
 ;===========================================================================
 ;---------------------------------------------------------------------------
-;ƒXƒ^[ƒvƒ‰ƒ`ƒiEƒUEƒ[ƒ‹ƒhi–{‘Ìƒ‚[ƒhj
+;?X?^?[?v???`?i?E?U?E???[???h?i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 3200
@@ -705,7 +705,7 @@ triggerall = !var(24)
 triggerall = var(8) = [0,1]
 triggerall = !var(0)
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^[ƒvƒ‰ƒ`ƒiEƒUEƒ[ƒ‹ƒh" || (var(26)&2**14)
+triggerall = command = "?X?^?[?v???`?i?E?U?E???[???h" || (var(26)&2**14)
 triggerall = statetype != A
 triggerall = power >= 3000
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
@@ -756,7 +756,7 @@ trigger14 = StateNo = 430
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^[ƒvƒ‰ƒ`ƒiEƒUEƒ[ƒ‹ƒhiƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?X?^?[?v???`?i?E?U?E???[???h?i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 3250
@@ -765,7 +765,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0)
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^[ƒvƒ‰ƒ`ƒiEƒUEƒ[ƒ‹ƒh" || (var(26)&2**14)
+triggerall = command = "?X?^?[?v???`?i?E?U?E???[???h" || (var(26)&2**14)
 triggerall = statetype != A
 triggerall = power >= 3000
 triggerall = NumHelper(10000)
@@ -785,7 +785,7 @@ trigger12 = StateNo = 5201
 ignorehitpause = 1
 
 ;---------------------------------------------------------------------------
-;ƒ‰ƒbƒVƒ…ƒIƒ‰i–{‘Ìƒ‚[ƒhj
+;???b?V???I???i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 3300
@@ -795,7 +795,7 @@ triggerall = var(8) = [0,1]
 triggerall = !var(24)
 triggerall = !var(0)
 triggerall = roundstate = 2
-triggerall = command = "ƒ‰ƒbƒVƒ…ƒIƒ‰" || (var(26)&2**15)
+triggerall = command = "???b?V???I??" || (var(26)&2**15)
 triggerall = statetype != A
 triggerall = power >= 2000
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
@@ -818,7 +818,7 @@ trigger17 = StateNo = 5201
 ignorehitpause = 1
 
 ;---------------------------------------------------------------------------
-;ƒ‰ƒbƒVƒ…ƒIƒ‰iƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;???b?V???I???i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 3350
@@ -827,7 +827,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0)
 triggerall = roundstate = 2
-triggerall = command = "ƒ‰ƒbƒVƒ…ƒIƒ‰" || (var(26)&2**15)
+triggerall = command = "???b?V???I??" || (var(26)&2**15)
 triggerall = statetype != A
 triggerall = power >= 2000
 triggerall = NumHelper(10000)
@@ -847,7 +847,7 @@ trigger12 = StateNo = 5201
 ignorehitpause = 1
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^[ƒuƒŒƒCƒJ[i–{‘Ìƒ‚[ƒhj
+;?X?^?[?u???C?J?[?i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 3100
@@ -856,7 +856,7 @@ triggerall = !var(49)
 triggerall = var(8) = [0,1]
 triggerall = !var(24)
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^[ƒuƒŒƒCƒJ[1" || command = "ƒXƒ^[ƒuƒŒƒCƒJ[2" || command = "ƒXƒ^[ƒuƒŒƒCƒJ[3" || (var(26)&2**11) || (var(26)&2**12) || (var(26)&2**13)
+triggerall = command = "?X?^?[?u???C?J?[1" || command = "?X?^?[?u???C?J?[2" || command = "?X?^?[?u???C?J?[3" || (var(26)&2**11) || (var(26)&2**12) || (var(26)&2**13)
 triggerall = statetype != A
 triggerall = (power >= 1000 && !var(0)) || (var(0) = 1 && var(2) >= 52) || (var(0) = 3 && var(2) >= 52)
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
@@ -907,7 +907,7 @@ trigger14 = StateNo = 430
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^[ƒuƒŒƒCƒJ[iƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?X?^?[?u???C?J?[?i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 3150
@@ -916,7 +916,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = (power >= 1000 && !var(0)) || (var(0) = 1 && var(2) >= 52) || (var(0) = 3 && var(2) >= 52)
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^[ƒuƒŒƒCƒJ[1" || command = "ƒXƒ^[ƒuƒŒƒCƒJ[2" || command = "ƒXƒ^[ƒuƒŒƒCƒJ[3" || (var(26)&2**11) || (var(26)&2**12) || (var(26)&2**13)
+triggerall = command = "?X?^?[?u???C?J?[1" || command = "?X?^?[?u???C?J?[2" || command = "?X?^?[?u???C?J?[3" || (var(26)&2**11) || (var(26)&2**12) || (var(26)&2**13)
 triggerall = statetype != A
 triggerall = power >= 1000
 triggerall = NumHelper(10000)
@@ -936,7 +936,7 @@ trigger12 = StateNo = 5201
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒvƒbƒcƒ“ƒIƒ‰i–{‘Ìƒ‚[ƒhj
+;?v?b?c???I???i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 3000
@@ -946,7 +946,7 @@ triggerall = !var(24)
 triggerall = var(8) = [0,1]
 triggerall = (power >= 1000 && !var(0)) || (var(0) = 1 && var(2) >= 52) || (var(0) = 3 && var(2) >= 52)
 triggerall = roundstate = 2
-triggerall = command = "ƒvƒbƒcƒ“ƒIƒ‰" || (var(26)&2**10)
+triggerall = command = "?v?b?c???I??" || (var(26)&2**10)
 triggerall = statetype != A
 triggerall = power >= 1000
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
@@ -997,7 +997,7 @@ trigger14 = StateNo = 430
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒvƒbƒcƒ“ƒIƒ‰iƒXƒ^ƒ“ƒhƒ‚[ƒhji’nãj
+;?v?b?c???I???i?X?^???h???[?h?j?i?n??j
 [State -1, Taunt]
 type = ChangeState
 value = 3050
@@ -1006,7 +1006,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = (power >= 1000 && !var(0)) || (var(0) = 1 && var(2) >= 52) || (var(0) = 3 && var(2) >= 52)
 triggerall = roundstate = 2
-triggerall = command = "ƒvƒbƒcƒ“ƒIƒ‰" || (var(26)&2**10)
+triggerall = command = "?v?b?c???I??" || (var(26)&2**10)
 triggerall = statetype != A
 triggerall = power >= 1000
 triggerall = NumHelper(10000)
@@ -1026,7 +1026,7 @@ trigger12 = StateNo = 5201
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒvƒbƒcƒ“ƒIƒ‰iƒXƒ^ƒ“ƒhƒ‚[ƒhji‹ó’†j
+;?v?b?c???I???i?X?^???h???[?h?j?i???j
 [State -1, Taunt]
 type = ChangeState
 value = 3060
@@ -1035,7 +1035,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = (power >= 1000 && !var(0)) || (var(0) = 1 && var(2) >= 52) || (var(0) = 3 && var(2) >= 52)
 triggerall = roundstate = 2
-triggerall = command = "ƒvƒbƒcƒ“ƒIƒ‰" || (var(26)&2**10)
+triggerall = command = "?v?b?c???I??" || (var(26)&2**10)
 triggerall = statetype = A
 triggerall = NumHelper(10000)
 triggerall = Helper(10000),stateno != 10840
@@ -1048,7 +1048,7 @@ ignorehitpause = 0
 
 ;===========================================================================
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhoŒ»UŒ‚
+;?X?^???h?o???U??
 [State -1]
 type = ChangeState
 value = 840
@@ -1058,7 +1058,7 @@ triggerall = var(8) = [0,1]
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^ƒ“ƒhoŒ»UŒ‚" || (var(26)&2**8)
+triggerall = command = "?X?^???h?o???U??" || (var(26)&2**8)
 triggerall = statetype != A
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
 trigger2 = StateNo = 195
@@ -1107,7 +1107,7 @@ trigger14 = StateNo = 430
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^[ƒtƒBƒ“ƒK[iƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?X?^?[?t?B???K?[?i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1250
@@ -1116,7 +1116,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^[ƒtƒBƒ“ƒK[" || (var(26)&2**6)
+triggerall = command = "?X?^?[?t?B???K?[" || (var(26)&2**6)
 triggerall = statetype != A
 triggerall = NumHelper(10000)
 triggerall = Helper(10000),stateno != 10840
@@ -1138,7 +1138,7 @@ trigger15 = StateNo = 5201
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^[ƒtƒBƒ“ƒK[i–{‘Ìƒ‚[ƒhj
+;?X?^?[?t?B???K?[?i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1200
@@ -1148,7 +1148,7 @@ triggerall = var(8) = [0,1]
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^[ƒtƒBƒ“ƒK[" || (var(26)&2**6)
+triggerall = command = "?X?^?[?t?B???K?[" || (var(26)&2**6)
 triggerall = statetype != A
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
 trigger2 = StateNo = 195
@@ -1198,7 +1198,7 @@ trigger14 = StateNo = 430
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ]ƒb‚Æ‚·‚é‚ºiƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?]?b??????i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1350
@@ -1207,7 +1207,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0)
 triggerall = roundstate = 2
-triggerall = command = "ƒ]ƒb‚Æ‚·‚é‚º" || (var(26)&2**7)
+triggerall = command = "?]?b?????" || (var(26)&2**7)
 triggerall = statetype != A
 triggerall = NumHelper(10000)
 triggerall = Helper(10000),stateno != 10840
@@ -1226,7 +1226,7 @@ trigger12 = StateNo = 5201
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ]ƒb‚Æ‚·‚é‚ºi–{‘Ìƒ‚[ƒhj
+;?]?b??????i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1300
@@ -1236,7 +1236,7 @@ triggerall = var(8) = [0,1]
 triggerall = !var(24)
 triggerall = !var(0)
 triggerall = roundstate = 2
-triggerall = command = "ƒ]ƒb‚Æ‚·‚é‚º" || (var(26)&2**7)
+triggerall = command = "?]?b?????" || (var(26)&2**7)
 triggerall = statetype != A
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
 trigger2 = StateNo = 195
@@ -1258,7 +1258,7 @@ trigger17 = StateNo = 5201
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒIƒ‰ƒIƒ‰i–{‘Ìƒ‚[ƒhj
+;?I???I???i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1000
@@ -1268,7 +1268,7 @@ triggerall = var(8) = [0,1]
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒIƒ‰ƒIƒ‰1" || command = "ƒIƒ‰ƒIƒ‰2" || command = "ƒIƒ‰ƒIƒ‰3" || (var(26)&2**0) || (var(26)&2**1) || (var(26)&2**2)
+triggerall = command = "?I???I??1" || command = "?I???I??2" || command = "?I???I??3" || (var(26)&2**0) || (var(26)&2**1) || (var(26)&2**2)
 triggerall = statetype != A
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
 trigger2 = StateNo = 195
@@ -1318,7 +1318,7 @@ trigger14 = StateNo = 430
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒIƒ‰ƒIƒ‰iƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?I???I???i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1050
@@ -1327,7 +1327,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒIƒ‰ƒIƒ‰1" || command = "ƒIƒ‰ƒIƒ‰2" || command = "ƒIƒ‰ƒIƒ‰3" || (var(26)&2**0) || (var(26)&2**1) || (var(26)&2**2)
+triggerall = command = "?I???I??1" || command = "?I???I??2" || command = "?I???I??3" || (var(26)&2**0) || (var(26)&2**1) || (var(26)&2**2)
 triggerall = statetype != A
 triggerall = NumHelper(10000)
 triggerall = Helper(10000),stateno != 10840
@@ -1346,7 +1346,7 @@ trigger12 = StateNo = 5201
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒIƒ‰ƒIƒ‰iƒXƒ^ƒ“ƒhƒ‚[ƒhji‹ó’†j
+;?I???I???i?X?^???h???[?h?j?i???j
 [State -1, Taunt]
 type = ChangeState
 value = 1060
@@ -1355,7 +1355,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒIƒ‰ƒIƒ‰1" || command = "ƒIƒ‰ƒIƒ‰2" || command = "ƒIƒ‰ƒIƒ‰3" || (var(26)&2**0) || (var(26)&2**1) || (var(26)&2**2)
+triggerall = command = "?I???I??1" || command = "?I???I??2" || command = "?I???I??3" || (var(26)&2**0) || (var(26)&2**1) || (var(26)&2**2)
 triggerall = statetype = A
 triggerall = NumHelper(10000)
 triggerall = Helper(10000),stateno != 10840
@@ -1367,7 +1367,7 @@ trigger5 = StateNo = 720
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ}ƒbƒnƒIƒ‰i–{‘Ìƒ‚[ƒhj
+;?}?b?n?I???i?{????[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1100
@@ -1377,7 +1377,7 @@ triggerall = var(8) = [0,1]
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒ}ƒbƒnƒIƒ‰1" || command = "ƒ}ƒbƒnƒIƒ‰2" || command = "ƒ}ƒbƒnƒIƒ‰3" || (var(26)&2**3) || (var(26)&2**4) || (var(26)&2**5)
+triggerall = command = "?}?b?n?I??1" || command = "?}?b?n?I??2" || command = "?}?b?n?I??3" || (var(26)&2**3) || (var(26)&2**4) || (var(26)&2**5)
 triggerall = statetype != A
 trigger1 = ctrl || stateno = 40 || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno = 105 && AnimElemTime(2) >= 1)
 trigger2 = StateNo = 195
@@ -1427,7 +1427,7 @@ trigger14 = StateNo = 430
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ}ƒbƒnƒIƒ‰iƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?}?b?n?I???i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1150
@@ -1436,7 +1436,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒ}ƒbƒnƒIƒ‰1" || command = "ƒ}ƒbƒnƒIƒ‰2" || command = "ƒ}ƒbƒnƒIƒ‰3" || (var(26)&2**3) || (var(26)&2**4) || (var(26)&2**5)
+triggerall = command = "?}?b?n?I??1" || command = "?}?b?n?I??2" || command = "?}?b?n?I??3" || (var(26)&2**3) || (var(26)&2**4) || (var(26)&2**5)
 triggerall = statetype != A
 triggerall = NumHelper(10000)
 triggerall = Helper(10000),stateno != 10840
@@ -1456,7 +1456,7 @@ trigger13 = StateNo = 5201
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ}ƒbƒnƒIƒ‰iƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?}?b?n?I???i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1150
@@ -1465,7 +1465,7 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒ}ƒbƒnƒIƒ‰1" || command = "ƒ}ƒbƒnƒIƒ‰2" || command = "ƒ}ƒbƒnƒIƒ‰3" || (var(26)&2**3) || (var(26)&2**4) || (var(26)&2**5)
+triggerall = command = "?}?b?n?I??1" || command = "?}?b?n?I??2" || command = "?}?b?n?I??3" || (var(26)&2**3) || (var(26)&2**4) || (var(26)&2**5)
 triggerall = statetype != A
 triggerall = NumHelper(10000)
 triggerall = helper(10000),stateno = 10840
@@ -1474,7 +1474,7 @@ trigger1 = StateNo = 840
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ}ƒbƒnƒIƒ‰i’ÇŒ‚jiƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?}?b?n?I???i????j?i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1160
@@ -1483,12 +1483,12 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒ}ƒbƒnƒIƒ‰1" || (var(26)&2**3)
+triggerall = command = "?}?b?n?I??1" || (var(26)&2**3)
 triggerall = statetype != A
 trigger1 = stateno = 1150 && (animelemtime(12+(var(5)*2)) > 0 || (var(41) = [1,2]))
 ignorehitpause = 1
 
-;ƒ}ƒbƒnƒIƒ‰i’ÇŒ‚jiƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?}?b?n?I???i????j?i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1170
@@ -1497,12 +1497,12 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒ}ƒbƒnƒIƒ‰2" || (var(26)&2**4)
+triggerall = command = "?}?b?n?I??2" || (var(26)&2**4)
 triggerall = statetype != A
 trigger1 = stateno = 1150 && (animelemtime(12+(var(5)*2)) > 0 || (var(41) = [1,2]))
 ignorehitpause = 1
 
-;ƒ}ƒbƒnƒIƒ‰i’ÇŒ‚jiƒXƒ^ƒ“ƒhƒ‚[ƒhj
+;?}?b?n?I???i????j?i?X?^???h???[?h?j
 [State -1, Taunt]
 type = ChangeState
 value = 1180
@@ -1511,13 +1511,13 @@ triggerall = var(49)
 triggerall = !var(24)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒ}ƒbƒnƒIƒ‰3" || (var(26)&2**5)
+triggerall = command = "?}?b?n?I??3" || (var(26)&2**5)
 triggerall = statetype != A
 trigger1 = stateno = 1150 && (animelemtime(12+(var(5)*2)) > 0 || (var(41) = [1,2]))
 ignorehitpause = 1
 
 ;---------------------------------------------------------------------------
-;ƒ^ƒ“ƒfƒ€ƒRƒ“ƒ{
+;?^???f???R???{
 [State -1, Taunt]
 type = ChangeState
 value = 850
@@ -1527,7 +1527,7 @@ triggerall = !var(24)
 triggerall = !var(39)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒ^ƒ“ƒfƒ€" || (var(26)&2**9)
+triggerall = command = "?^???f??" || (var(26)&2**9)
 triggerall = (power >= 1000 && var(0) != 1) || (var(0) = 1 && var(2) >= 52)
 triggerall = statetype != A
 triggerall = NumHelper(10000)
@@ -1586,20 +1586,20 @@ ignorehitpause = 0
 
 ;===========================================================================
 ;---------------------------------------------------------------------------
-;ƒK[ƒhƒLƒƒƒ“ƒZƒ‹UŒ‚
+;?K?[?h?L?????Z???U??
 [State -1]
 type = ChangeState
 value = ifelse(var(49),1950,1900)
 triggerall = !var(59)
 triggerall = !var(0) || (var(0) = 1 && var(2)) || (var(0) = 3 && var(2))
 triggerall = roundstate = 2
-triggerall = command = "ƒXƒ^[ƒtƒBƒ“ƒK["
+triggerall = command = "?X?^?[?t?B???K?["
 triggerall = prevstateno != [810,811]
 trigger1 = stateno = 150 || stateno = 151 || stateno = 152 || stateno = 153
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒAƒhƒoƒ“ƒVƒ“ƒOƒK[ƒh
+;?A?h?o???V???O?K?[?h
 [State -1]
 type = ChangeState
 value = 810
@@ -1612,7 +1612,7 @@ trigger1 = stateno = 150 || stateno = 151 || stateno = 152 || stateno = 153
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;’§”­
+;????
 [State -1, Taunt]
 type = ChangeState
 value = 195+(random%2)
@@ -1625,7 +1625,7 @@ triggerall = Helper(10000),stateno != 10840
 trigger1 = ctrl
 
 ;---------------------------------------------------------------------------
-;ƒ‰ƒ“
+;????
 [State -1, Run Fwd]
 type = ChangeState
 value = 100
@@ -1648,7 +1648,7 @@ trigger9 = StateNo = 501 && (prevstateno != [100,105]) && animelemtime(6) >= 1
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;Œã‘Şƒ_ƒbƒVƒ…
+;???_?b?V??
 [State -1, Run Back]
 type = ChangeState
 value = 105
@@ -1671,7 +1671,7 @@ trigger9 = StateNo = 501 && (prevstateno != [100,105]) && animelemtime(6) >= 1
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;2’iƒWƒƒƒ“ƒv
+;2?i?W?????v
 [State -1, Run Back]
 type = ChangeState
 triggerall = !var(53)
@@ -1684,7 +1684,7 @@ trigger2 = stateno = 10825
 value = 48
 
 ;---------------------------------------------------------------------------
-;‰ñ‚è‚İ
+;?????
 [State -1]
 type = ChangeState
 value = 800
@@ -1708,7 +1708,7 @@ trigger7 = StateNo = 420 && (prevstateno != [100,105]) && time <= 2
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;“Š‚°
+;????
 [State -1, Throw]
 type = ChangeState
 value = 900
@@ -1728,7 +1728,7 @@ trigger1 = p2statetype = S || p2statetype = C
 trigger1 = p2movetype != H
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒh”­Œ»i’nãj
+;?X?^???h?????i?n??j
 [State -1, Taunt]
 type = ChangeState
 value = 10820
@@ -1747,7 +1747,7 @@ trigger1 = ctrl || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒŒƒo[‘O—§‚¿’†UŒ‚i–{‘Ìj
+;???o?[?O???????U???i?{??j
 [State -1, Taunt]
 type = ChangeState
 value = 230
@@ -1764,7 +1764,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒŒƒo[‘O—§‚¿‹­UŒ‚i–{‘Ìj
+;???o?[?O???????U???i?{??j
 [State -1, Taunt]
 type = ChangeState
 value = 240
@@ -1782,7 +1782,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒŒƒo[‘O‚µ‚á‚ª‚İ‹­UŒ‚i–{‘Ìj
+;???o?[?O????????U???i?{??j
 [State -1, Taunt]
 type = ChangeState
 value = 430
@@ -1800,7 +1800,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;—§‚¿ãUŒ‚i–{‘Ìj
+;??????U???i?{??j
 [State -1, Taunt]
 type = ChangeState
 value = 200
@@ -1817,7 +1817,7 @@ trigger2 = StateNo = 200 && (prevstateno != [100,105]) && animelemtime(6) > 0
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;—§‚¿’†UŒ‚i–{‘Ìj
+;???????U???i?{??j
 [State -1, Taunt]
 type = ChangeState
 value = 210
@@ -1834,7 +1834,7 @@ trigger2 = StateNo = 200 && (prevstateno != [100,105]) && animelemtime(6) > 0
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;—§‚¿‹­UŒ‚i–{‘Ìj
+;???????U???i?{??j
 [State -1, Taunt]
 type = ChangeState
 value = ifelse(var(8),210,220)
@@ -1850,7 +1850,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ_ƒbƒVƒ…—§‚¿‹­UŒ‚i–{‘Ìj
+;?_?b?V?????????U???i?{??j
 [State -1, Taunt]
 type = ChangeState
 value = ifelse(var(8),210,221)
@@ -1866,7 +1866,7 @@ trigger1 = (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno 
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‚µ‚á‚ª‚İãUŒ‚i–{‘Ìj
+;???????U???i?{??j
 [State -1]
 type = ChangeState
 value = 400
@@ -1884,7 +1884,7 @@ trigger3 = StateNo = 400 && (prevstateno != [100,105]) && animelemtime(7) > 0
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‚µ‚á‚ª‚İ’†UŒ‚i–{‘Ìj
+;????????U???i?{??j
 [State -1]
 type = ChangeState
 value = ifelse(var(8),400,410)
@@ -1900,7 +1900,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ_ƒbƒVƒ…‚µ‚á‚ª‚İ’†UŒ‚i–{‘Ìj
+;?_?b?V??????????U???i?{??j
 [State -1]
 type = ChangeState
 value = ifelse(var(8),400,411)
@@ -1916,7 +1916,7 @@ trigger1 = (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno 
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‚µ‚á‚ª‚İ‹­UŒ‚i–{‘Ìj
+;????????U???i?{??j
 [State -1]
 type = ChangeState
 value = ifelse(var(8),400,420)
@@ -1932,7 +1932,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ_ƒbƒVƒ…‚µ‚á‚ª‚İ‹­UŒ‚i–{‘Ìj
+;?_?b?V??????????U???i?{??j
 [State -1]
 type = ChangeState
 value = ifelse(var(8),400,421)
@@ -1948,7 +1948,7 @@ trigger1 = (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno 
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒWƒƒƒ“ƒvãUŒ‚i–{‘Ìj
+;?W?????v??U???i?{??j
 [State -1]
 type = ChangeState
 value = 600
@@ -1964,7 +1964,7 @@ trigger3 = stateno = 835
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒWƒƒƒ“ƒv’†UŒ‚i–{‘Ìj
+;?W?????v???U???i?{??j
 [State -1]
 type = ChangeState
 value = 610
@@ -1980,7 +1980,7 @@ trigger3 = stateno = 835
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒWƒƒƒ“ƒv‹­UŒ‚i–{‘Ìj
+;?W?????v???U???i?{??j
 [State -1]
 type = ChangeState
 value = 620
@@ -1996,7 +1996,7 @@ trigger3 = stateno = 835
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒh‰ğœi’nãj
+;?X?^???h?????i?n??j
 [State -1, Taunt]
 type = ChangeState
 value = 830
@@ -2014,7 +2014,7 @@ trigger1 = ctrl || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg1-3
+;?X?^???h?R???{???[?g1-3
 [State -1, Taunt]
 type = ChangeState
 value = 321
@@ -2034,7 +2034,7 @@ trigger4 = StateNo = 511 && (prevstateno = 300 || prevstateno = 500) && (animele
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg1-3
+;?X?^???h?R???{???[?g1-3
 [State -1, Taunt]
 type = ChangeState
 value = 321
@@ -2051,7 +2051,7 @@ trigger1 = StateNo = 311 && var(5) && (animelemtime(6) > 0 || var(41) = [1,2])
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg1-3
+;?X?^???h?R???{???[?g1-3
 [State -1, Taunt]
 type = ChangeState
 value = 321
@@ -2068,7 +2068,7 @@ trigger1 = StateNo = 310 && (prevstateno != [100,105]) && (animelemtime(7) > 0 |
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg1-3
+;?X?^???h?R???{???[?g1-3
 [State -1, Taunt]
 type = ChangeState
 value = 321
@@ -2085,7 +2085,7 @@ trigger1 = StateNo = 301 && !var(5) && (animelemtime(4) > 0 || var(41) = [1,2])
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-2
+;?X?^???h?R???{???[?g2-2
 [State -1, Taunt]
 type = ChangeState
 value = 501
@@ -2102,7 +2102,7 @@ trigger1 = StateNo = 511 && prevstateno = 500 && (animelemtime(6) > 0 || var(41)
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-2
+;?X?^???h?R???{???[?g2-2
 [State -1, Taunt]
 type = ChangeState
 value = 511
@@ -2120,7 +2120,7 @@ trigger2 = StateNo = 500 && (prevstateno != [100,105]) && (animelemtime(6) > 0 |
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-2
+;?X?^???h?R???{???[?g2-2
 [State -1, Taunt]
 type = ChangeState
 value = 512
@@ -2137,7 +2137,7 @@ trigger1 = StateNo = 341 && prevstateno = 310 && (animelemtime(5) > 0 || var(41)
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-2
+;?X?^???h?R???{???[?g2-2
 [State -1, Taunt]
 type = ChangeState
 value = 511
@@ -2154,7 +2154,7 @@ trigger1 = StateNo = 501 && (animelemtime(5) > 0 || var(41) = [1,2])
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-3
+;?X?^???h?R???{???[?g2-3
 [State -1, Taunt]
 type = ChangeState
 value = 521
@@ -2174,7 +2174,7 @@ trigger3 = StateNo = 511 && (prevstateno = 300 || prevstateno = 500) && (animele
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-3
+;?X?^???h?R???{???[?g2-3
 [State -1, Taunt]
 type = ChangeState
 value = 521
@@ -2191,7 +2191,7 @@ trigger1 = StateNo = 341 && prevstateno = 310 && (animelemtime(5) > 0 || var(41)
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-3
+;?X?^???h?R???{???[?g2-3
 [State -1, Taunt]
 type = ChangeState
 value = 531
@@ -2208,7 +2208,7 @@ trigger1 = StateNo = 311 && prevstateno != 500 && !var(5) && (animelemtime(5) > 
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg2-3
+;?X?^???h?R???{???[?g2-3
 [State -1, Taunt]
 type = ChangeState
 value = 532
@@ -2225,7 +2225,7 @@ trigger1 = StateNo = 511 && prevstateno = 501 && (animelemtime(6) > 0 || var(41)
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg3-2
+;?X?^???h?R???{???[?g3-2
 [State -1, Taunt]
 type = ChangeState
 value = 301
@@ -2242,7 +2242,7 @@ trigger1 = StateNo = 300 && (prevstateno != [100,105]) && (animelemtime(4) > 0 |
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg1-2
+;?X?^???h?R???{???[?g1-2
 [State -1, Taunt]
 type = ChangeState
 value = 311
@@ -2261,7 +2261,7 @@ trigger3 = StateNo = 301 && (animelemtime(4) > 0 || var(41) = [1,2])
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg6-4
+;?X?^???h?R???{???[?g6-4
 [State -1, Taunt]
 type = ChangeState
 value = 331
@@ -2279,7 +2279,7 @@ trigger2 = StateNo = 511 && prevstateno = 501 && (animelemtime(4) > 0 || var(41)
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg1-3
+;?X?^???h?R???{???[?g1-3
 [State -1, Taunt]
 type = ChangeState
 value = 341
@@ -2296,7 +2296,7 @@ trigger1 = StateNo = 310 && (prevstateno != [100,105]) && (animelemtime(7) > 0 |
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒhƒRƒ“ƒ{ƒ‹[ƒg1-3
+;?X?^???h?R???{???[?g1-3
 [State -1, Taunt]
 type = ChangeState
 value = 342
@@ -2313,7 +2313,7 @@ trigger1 = StateNo = 311 && prevstateno = 500 && (animelemtime(6) > 0 || var(41)
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‘O—§‚¿’†UŒ‚iƒXƒ^ƒ“ƒhj
+;?O???????U???i?X?^???h?j
 [State -1, Taunt]
 type = ChangeState
 value = 330
@@ -2331,7 +2331,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;—§‚¿ãUŒ‚iƒXƒ^ƒ“ƒhj
+;??????U???i?X?^???h?j
 [State -1, Taunt]
 type = ChangeState
 value = 300
@@ -2349,7 +2349,7 @@ trigger1 = ctrl || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;—§‚¿’†UŒ‚iƒXƒ^ƒ“ƒhj
+;???????U???i?X?^???h?j
 [State -1, Taunt]
 type = ChangeState
 value = 310
@@ -2367,7 +2367,7 @@ trigger1 = ctrl || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‹ß‹——£—§‚¿‹­UŒ‚iƒXƒ^ƒ“ƒhj
+;????????????U???i?X?^???h?j
 [State -1, Taunt]
 type = ChangeState
 value = 340
@@ -2386,7 +2386,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‰“‹——£—§‚¿‹­UŒ‚iƒXƒ^ƒ“ƒhj
+;?????????????U???i?X?^???h?j
 [State -1, Taunt]
 type = ChangeState
 value = 320
@@ -2404,7 +2404,7 @@ trigger1 = ctrl || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‚µ‚á‚ª‚İãUŒ‚iƒXƒ^ƒ“ƒhj
+;???????U???i?X?^???h?j
 [State -1]
 type = ChangeState
 value = 500
@@ -2422,7 +2422,7 @@ trigger1 = ctrl || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‚µ‚á‚ª‚İ’†UŒ‚iƒXƒ^ƒ“ƒhj
+;????????U???i?X?^???h?j
 [State -1]
 type = ChangeState
 value = 510
@@ -2440,7 +2440,7 @@ trigger1 = ctrl || (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;‚µ‚á‚ª‚İ‹­UŒ‚iƒXƒ^ƒ“ƒhj
+;????????U???i?X?^???h?j
 [State -1]
 type = ChangeState
 value = 520
@@ -2458,7 +2458,7 @@ trigger1 = ctrl
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒ_ƒbƒVƒ…‚µ‚á‚ª‚İ‹­UŒ‚iƒXƒ^ƒ“ƒhj
+;?_?b?V??????????U???i?X?^???h?j
 [State -1]
 type = ChangeState
 value = 530
@@ -2476,7 +2476,7 @@ trigger1 = (stateno = 100 && AnimElemTime(2) >= 1) || stateno = 101 || (stateno 
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒWƒƒƒ“ƒvãUŒ‚iƒXƒ^ƒ“ƒhj
+;?W?????v??U???i?X?^???h?j
 [State -1]
 type = ChangeState
 value = 700
@@ -2494,7 +2494,7 @@ trigger3 = stateno = 10825
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒWƒƒƒ“ƒv’†UŒ‚iƒXƒ^ƒ“ƒhj
+;?W?????v???U???i?X?^???h?j
 [State -1]
 type = ChangeState
 value = 710
@@ -2512,7 +2512,7 @@ trigger3 = stateno = 10825
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒWƒƒƒ“ƒv‹­UŒ‚iƒXƒ^ƒ“ƒhj
+;?W?????v???U???i?X?^???h?j
 [State -1]
 type = ChangeState
 value = 720
@@ -2530,7 +2530,7 @@ trigger3 = stateno = 10825
 ignorehitpause = 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒh”­Œ»i‹ó’†j
+;?X?^???h?????i???j
 [State -1, Taunt]
 type = ChangeState
 value = 10825
@@ -2549,7 +2549,7 @@ trigger1 = statetype = A
 trigger2 = stateno = 40 && time > 0
 
 ;---------------------------------------------------------------------------
-;ƒXƒ^ƒ“ƒh‰ğœi‹ó’†j
+;?X?^???h?????i???j
 [State -1, Taunt]
 type = ChangeState
 value = 835
